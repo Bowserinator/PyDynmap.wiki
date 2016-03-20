@@ -48,3 +48,8 @@ Returns in this format:
 
 dynmap.getClaimPlayer(player,world="all") #Returns claims in above format for player. World defaults to all, otherwise you can only specify 1 world to get claims for. 
 ```
+#####IMPORTANT
+To avoid unnecessary CPU usage you don't want to update all the time. So before running said commands do this:
+```
+dynmap.update() #Updates data so everything is up to date.
+```
