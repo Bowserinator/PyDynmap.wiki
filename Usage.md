@@ -46,4 +46,5 @@ Returns in this format:
   }
 }
 
+dynmap.getClaimPlayer(player,world="all") #Returns claims in above format for player. World defaults to all, otherwise you can only specify 1 world to get claims for. 
 ```
