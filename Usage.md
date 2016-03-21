@@ -7,7 +7,7 @@ dynmap = pyDynmap.Dynmap("dynmap.server.com") #Your server dynmap ip here, same 
 ```
 #####Now you can use any of these example functions
 ```
-dynmap.getServerTick() #[String] Returns server time in ticks, from 0-24000, see http://minecraft.gamepedia.com/Tick
+dynmap.getServerTick() #[Int] Returns server time in ticks, from 0-24000, see http://minecraft.gamepedia.com/Tick
 dynmap.getServerTime() #[String] Returns server time, from 00:00 to 23:59. 
 
 dynmap.getPlayers() #[Dictionary] Returns dictionary of all players, ie { "name": {"account":"AccountName"... }, "name2": { ... }}
@@ -46,7 +46,7 @@ Returns in this format:
   }
 }
 
-dynmap.getClaimPlayer(player,world="all") #Returns claims in above format for player. World defaults to all, otherwise you can only specify 1 world to get claims for. 
+dynmap.getClaimPlayer(player,world="all") [Array] #Returns claims in above format for player. World defaults to all, otherwise you can only specify 1 world to get claims for. 
 ```
 #####IMPORTANT
 To avoid unnecessary CPU usage you don't want to update all the time. So before running said commands do this:
